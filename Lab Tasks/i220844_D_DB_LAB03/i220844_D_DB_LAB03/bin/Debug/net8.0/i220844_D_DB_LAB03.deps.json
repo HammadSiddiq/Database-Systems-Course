@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "i220844_D_DB_LAB03/1.0.0": {
+        "runtime": {
+          "i220844_D_DB_LAB03.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "i220844_D_DB_LAB03/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

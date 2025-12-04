@@ -1,0 +1,4 @@
+transaction_id,account_id,transaction_type,amount,timestamp
+1,101,deposit,1000,4/22/2024 10:00
+2,102,withdrawal,500,4/22/2024 11:00
+3,103,deposit,2000,4/22/2024 12:00

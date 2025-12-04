@@ -1,0 +1,14 @@
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\bin\Debug\net8.0\i220844_D_DB_LAB03.exe
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\bin\Debug\net8.0\i220844_D_DB_LAB03.deps.json
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\bin\Debug\net8.0\i220844_D_DB_LAB03.runtimeconfig.json
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\bin\Debug\net8.0\i220844_D_DB_LAB03.dll
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\bin\Debug\net8.0\i220844_D_DB_LAB03.pdb
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.AssemblyInfoInputs.cache
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.AssemblyInfo.cs
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.csproj.CoreCompileInputs.cache
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.dll
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\refint\i220844_D_DB_LAB03.dll
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.pdb
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\i220844_D_DB_LAB03.genruntimeconfig.cache
+C:\Users\Hammad\Desktop\i220844_D_DB_LAB03\i220844_D_DB_LAB03\obj\Debug\net8.0\ref\i220844_D_DB_LAB03.dll

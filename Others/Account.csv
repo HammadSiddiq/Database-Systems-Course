@@ -1,0 +1,4 @@
+account_id,customer_id,account_type,balance
+101,1,savings,5000
+102,2,checking,2000
+103,3,savings,8000

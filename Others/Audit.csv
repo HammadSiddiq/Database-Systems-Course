@@ -1,0 +1,4 @@
+audit_id,user_id,action,timestamp,details
+1,101,create account,4/22/2024 9:00,Account 101 created
+2,102,update customer info,4/22/2024 10:30,Customer 2 email updated
+3,103,delete transaction,4/22/2024 13:00,Transaction 3 deleted

@@ -1,0 +1,4 @@
+customer_id,name,email,phone,address
+1,John Smith,john@example.com,1234567890,"123 Main St, Anytown"
+2,Alice Brown,alice@example.com,1987654321,"456 Oak Ave, Newtown"
+3,Bob Johnson,bob@example.com,1122334455,"789 Elm St, Somecity"
